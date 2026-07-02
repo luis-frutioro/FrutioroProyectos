@@ -1,0 +1,7 @@
+streamlit
+pandas
+openpyxl
+pdfplumber
+scipy
+numpy
+python-dateutil
